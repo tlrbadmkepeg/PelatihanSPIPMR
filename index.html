@@ -668,24 +668,22 @@ let state = {
 //  SLIDES DATA (8 Modul, 28 Slide)
 // =============================================
 const SLIDES = [
-  // ══════════════════════════════════════
-  // MODUL 1: REFRESHMENT KONSEP DASAR
-  // ══════════════════════════════════════
+  // MODUL 1
   {
     module: 'Modul 1', topic: 'Refreshment Konsep Dasar SPIP & Manajemen Risiko',
-    title: 'Konsep Dasar SPIP – Sistem Pengendalian Intern Pemerintah',
+    title: 'Konsep Dasar SPIP - Sistem Pengendalian Intern Pemerintah',
     subtitle: 'Landasan hukum, tujuan, dan lima unsur SPIP berdasarkan PP No. 60 Tahun 2008',
-    icon: '🏛️', iconLabel: 'SPIP',
+    icon: '🏛', iconLabel: 'SPIP',
     content: () => `
-      <div class="slide-visual"><div class="slide-visual-content"><div>🏛️ 🛡️ ✅</div><h3>SPIP – Sistem Pengendalian Intern Pemerintah</h3></div></div>
+      <div class="slide-visual"><div class="slide-visual-content"><div>🏛 🛡 ✅</div><h3>SPIP – Sistem Pengendalian Intern Pemerintah</h3></div></div>
       <div class="highlight-box"><div class="hb-label">Definisi SPIP (PP No. 60/2008)</div>
-      <p>SPIP adalah proses integral pada tindakan dan kegiatan yang dilakukan secara <strong>terus-menerus oleh pimpinan dan seluruh pegawai</strong> untuk memberikan keyakinan memadai atas tercapainya tujuan organisasi melalui kegiatan yang efektif dan efisien, keandalan pelaporan keuangan, pengamanan aset, dan kepatuhan peraturan.</p></div>
+      <p>SPIP adalah proses integral pada tindakan dan kegiatan yang dilakukan secara <strong>terus-menerus oleh pimpinan dan seluruh pegawai</strong> untuk memberikan keyakinan memadai atas tercapainya tujuan organisasi.</p></div>
       <p style="font-size:14px; font-weight:600; color:var(--navy); margin-bottom:10px;">5 Unsur SPIP (berbasis COSO Framework):</p>
       <ul class="content-list">
-        <li><span class="bullet">1</span><span><strong>Lingkungan Pengendalian</strong> – Fondasi SPIP: komitmen dan integritas pimpinan, nilai etika, struktur organisasi, dan manajemen SDM yang mendukung pengendalian intern</span></li>
-        <li><span class="bullet">2</span><span><strong>Penilaian Risiko</strong> – Identifikasi dan analisis risiko yang mengancam pencapaian tujuan; menjadi dasar penetapan respons risiko dan kegiatan pengendalian</span></li>
-        <li><span class="bullet">3</span><span><strong>Kegiatan Pengendalian</strong> – Kebijakan dan prosedur yang memastikan arahan pimpinan dilaksanakan: otorisasi, rekonsiliasi, pemisahan fungsi, pengamanan aset</span></li>
-        <li><span class="bullet">4</span><span><strong>Informasi & Komunikasi</strong> – Informasi relevan diidentifikasi, dicatat, dan dikomunikasikan tepat waktu untuk mendukung pelaksanaan tanggung jawab pengendalian</span></li>
+        <li><span class="bullet">1</span><span><strong>Lingkungan Pengendalian</strong> – Fondasi SPIP: komitmen dan integritas pimpinan, nilai etika, struktur organisasi, dan manajemen SDM</span></li>
+        <li><span class="bullet">2</span><span><strong>Penilaian Risiko</strong> – Identifikasi dan analisis risiko yang mengancam pencapaian tujuan; menjadi dasar penetapan respons dan kegiatan pengendalian</span></li>
+        <li><span class="bullet">3</span><span><strong>Kegiatan Pengendalian</strong> – Kebijakan dan prosedur yang memastikan arahan pimpinan dilaksanakan: otorisasi, rekonsiliasi, pemisahan fungsi</span></li>
+        <li><span class="bullet">4</span><span><strong>Informasi & Komunikasi</strong> – Informasi relevan diidentifikasi, dicatat, dan dikomunikasikan tepat waktu untuk mendukung pengendalian</span></li>
         <li><span class="bullet">5</span><span><strong>Pemantauan</strong> – Evaluasi berkelanjutan dan terpisah atas kualitas kinerja SPIP; hasil digunakan untuk perbaikan sistemik</span></li>
       </ul>
     `
@@ -697,21 +695,18 @@ const SLIDES = [
     icon: '⚠️', iconLabel: 'Manajemen Risiko',
     content: () => `
       <div class="highlight-box"><div class="hb-label">Definisi Risiko & Manajemen Risiko</div>
-      <p>Risiko adalah <strong>ketidakpastian yang berpengaruh pada pencapaian tujuan</strong>. Manajemen risiko adalah proses terkoordinasi untuk mengarahkan dan mengendalikan organisasi dalam menghadapi risiko agar tujuan dapat tercapai secara optimal.</p></div>
+      <p>Risiko adalah <strong>ketidakpastian yang berpengaruh pada pencapaian tujuan</strong>. Manajemen risiko adalah proses terkoordinasi untuk mengarahkan dan mengendalikan organisasi dalam menghadapi risiko.</p></div>
       <div class="info-grid">
-        <div class="info-card"><div class="ic-icon">📋</div><div class="ic-title">PP No. 60/2008 – Landasan SPIP</div><div class="ic-desc">Pimpinan instansi pemerintah wajib melakukan penilaian risiko (Pasal 13-17) — identifikasi dan analisis risiko atas tujuan instansi</div></div>
+        <div class="info-card"><div class="ic-icon">📋</div><div class="ic-title">PP No. 60/2008 – Landasan SPIP</div><div class="ic-desc">Pimpinan instansi pemerintah wajib melakukan penilaian risiko (Pasal 13-17) – identifikasi dan analisis risiko atas tujuan instansi</div></div>
         <div class="info-card"><div class="ic-icon">📊</div><div class="ic-title">Perka BPKP No. 5/2021</div><div class="ic-desc">Penilaian Maturitas SPIP Terintegrasi – mengintegrasikan SPIP, manajemen risiko, dan pencapaian kinerja dalam satu framework penilaian</div></div>
         <div class="info-card"><div class="ic-icon">🎯</div><div class="ic-title">Tujuan Manajemen Risiko</div><div class="ic-desc">Memberikan jaminan memadai bahwa risiko yang dapat mengancam pencapaian tujuan organisasi telah diidentifikasi dan direspons secara tepat</div></div>
-        <div class="info-card"><div class="ic-icon">🔄</div><div class="ic-title">Siklus Manajemen Risiko</div><div class="ic-desc">Identifikasi → Analisis → Evaluasi → Penanganan → Pemantauan → Komunikasi — berjalan secara iteratif dan berkelanjutan</div></div>
+        <div class="info-card"><div class="ic-icon">🔄</div><div class="ic-title">Siklus Manajemen Risiko</div><div class="ic-desc">Identifikasi, Analisis, Evaluasi, Penanganan, Pemantauan, dan Komunikasi – berjalan secara iteratif dan berkelanjutan</div></div>
       </div>
     `
   },
-
-  // ══════════════════════════════════════
-  // MODUL 2: INTEGRASI SPIP, MR, KINERJA
-  // ══════════════════════════════════════
+  // MODUL 2
   {
-    module: 'Modul 2', topic: 'Integrasi SPIP, Manajemen Risiko & Kinerja',
+    module: 'Modul 2', topic: 'Integrasi SPIP, Manajemen Risiko & Kinerja Organisasi',
     title: 'SPIP Terintegrasi – Sinergi Pengendalian & Kinerja',
     subtitle: 'Hubungan antara SPIP, manajemen risiko, dan pencapaian kinerja organisasi',
     icon: '🔗', iconLabel: 'Integrasi',
@@ -719,18 +714,18 @@ const SLIDES = [
       <div class="highlight-box"><div class="hb-label">Mengapa SPIP Harus Terintegrasi?</div>
       <p>SPIP yang baik bukan hanya tentang kepatuhan prosedur, tetapi harus memberikan <strong>kontribusi nyata pada pencapaian kinerja</strong>. Perka BPKP No. 5/2021 mengintegrasikan SPIP, manajemen risiko, dan pengawasan intern dalam satu sistem yang kohesif.</p></div>
       <ul class="content-list">
-        <li><span class="bullet">🔗</span><span><strong>SPIP ↔ Kinerja</strong> – Pengendalian intern dirancang berdasarkan tujuan kinerja; setiap risiko yang tidak dikelola berpotensi menghambat pencapaian target kinerja instansi</span></li>
-        <li><span class="bullet">🔗</span><span><strong>Manajemen Risiko ↔ SPIP</strong> – Penilaian risiko menghasilkan kebutuhan pengendalian; kegiatan pengendalian merespons risiko yang teridentifikasi</span></li>
-        <li><span class="bullet">🔗</span><span><strong>Pengawasan Intern ↔ Keduanya</strong> – APIP memastikan SPIP dan manajemen risiko berjalan efektif; hasil pengawasan menjadi umpan balik perbaikan berkelanjutan</span></li>
+        <li><span class="bullet">1</span><span><strong>SPIP dengan Kinerja</strong> – Pengendalian intern dirancang berdasarkan tujuan kinerja; setiap risiko yang tidak dikelola berpotensi menghambat pencapaian target instansi</span></li>
+        <li><span class="bullet">2</span><span><strong>Manajemen Risiko dengan SPIP</strong> – Penilaian risiko menghasilkan kebutuhan pengendalian; kegiatan pengendalian merespons risiko yang teridentifikasi</span></li>
+        <li><span class="bullet">3</span><span><strong>Pengawasan Intern</strong> – APIP memastikan SPIP dan manajemen risiko berjalan efektif; hasil pengawasan menjadi umpan balik perbaikan berkelanjutan</span></li>
       </ul>
       <div class="info-grid">
-        <div class="info-card"><div class="ic-icon">📊</div><div class="ic-title">Level Maturitas SPIP</div><div class="ic-desc">Level 1 (Rintisan) → Level 2 (Berkembang) → Level 3 (Terdefinisi) → Level 4 (Terkelola) → Level 5 (Optimum); target nasional Level 3+</div></div>
-        <div class="info-card"><div class="ic-icon">🎯</div><div class="ic-title">Clean & Good Governance</div><div class="ic-desc">Semakin baik pengelolaan risiko, semakin baik SPIP; semakin baik SPIP, semakin mendukung terwujudnya tata kelola pemerintahan yang baik</div></div>
+        <div class="info-card"><div class="ic-icon">📊</div><div class="ic-title">Level Maturitas SPIP</div><div class="ic-desc">Level 1 (Rintisan) s/d Level 5 (Optimum); penilaian tahunan oleh BPKP; target nasional Level 3+ Terdefinisi</div></div>
+        <div class="info-card"><div class="ic-icon">🎯</div><div class="ic-title">Clean & Good Governance</div><div class="ic-desc">Semakin baik pengelolaan risiko, semakin baik SPIP; semakin baik SPIP, semakin mendukung tata kelola pemerintahan yang baik</div></div>
       </div>
     `
   },
   {
-    module: 'Modul 2', topic: 'Integrasi SPIP, Manajemen Risiko & Kinerja',
+    module: 'Modul 2', topic: 'Integrasi SPIP, Manajemen Risiko & Kinerja Organisasi',
     title: 'Konteks & Tujuan Organisasi sebagai Fondasi',
     subtitle: 'Menetapkan konteks risiko berdasarkan visi, misi, tujuan, dan sasaran organisasi',
     icon: '🎯', iconLabel: 'Konteks',
@@ -738,43 +733,38 @@ const SLIDES = [
       <div class="highlight-box"><div class="hb-label">Prinsip: Risiko Selalu Berkaitan dengan Tujuan</div>
       <p>Tanpa tujuan yang jelas, tidak ada risiko yang dapat diidentifikasi. Penetapan konteks risiko dimulai dari <strong>memahami visi, misi, tujuan strategis, dan sasaran kinerja</strong> instansi secara komprehensif.</p></div>
       <ul class="content-list">
-        <li><span class="bullet">🏛️</span><span><strong>Konteks Eksternal</strong> – Lingkungan regulasi, ekspektasi stakeholder, kondisi ekonomi-politik, dan perubahan kebijakan pemerintah pusat yang memengaruhi instansi</span></li>
-        <li><span class="bullet">🏢</span><span><strong>Konteks Internal</strong> – Struktur organisasi, SDM, anggaran, sistem IT, budaya kerja, dan kapasitas kelembagaan yang menentukan kemampuan mengelola risiko</span></li>
-        <li><span class="bullet">📋</span><span><strong>Sasaran Strategis & Operasional</strong> – Risiko diidentifikasi pada setiap level: sasaran strategis (Renstra), sasaran program (Renja), dan sasaran kegiatan (DPA/RKA)</span></li>
-        <li><span class="bullet">🤝</span><span><strong>Selera Risiko (Risk Appetite)</strong> – Tingkat risiko yang siap diterima organisasi dalam mengejar tujuan; ditetapkan oleh pimpinan tertinggi sebagai panduan pengambilan keputusan</span></li>
+        <li><span class="bullet">🏛</span><span><strong>Konteks Eksternal</strong> – Lingkungan regulasi, ekspektasi stakeholder, kondisi ekonomi-politik, dan perubahan kebijakan yang memengaruhi instansi</span></li>
+        <li><span class="bullet">🏢</span><span><strong>Konteks Internal</strong> – Struktur organisasi, SDM, anggaran, sistem IT, budaya kerja, dan kapasitas kelembagaan</span></li>
+        <li><span class="bullet">📋</span><span><strong>Sasaran Strategis & Operasional</strong> – Risiko diidentifikasi pada setiap level: sasaran strategis (Renstra), program (Renja), dan kegiatan (DPA/RKA)</span></li>
+        <li><span class="bullet">🤝</span><span><strong>Selera Risiko (Risk Appetite)</strong> – Tingkat risiko yang siap diterima organisasi dalam mengejar tujuan; ditetapkan oleh pimpinan tertinggi</span></li>
       </ul>
     `
   },
-
-  // ══════════════════════════════════════
-  // MODUL 3: IDENTIFIKASI RISIKO
-  // ══════════════════════════════════════
+  // MODUL 3
   {
-    module: 'Modul 3', topic: 'Identifikasi Risiko, Penyebab, Dampak & Kategori',
+    module: 'Modul 3', topic: 'Identifikasi Risiko, Penyebab, Dampak & Kategori Risiko',
     title: 'Identifikasi Risiko Secara Komprehensif',
     subtitle: 'Metodologi dan teknik identifikasi risiko yang efektif dalam lingkungan pemerintahan',
     icon: '🔍', iconLabel: 'Identifikasi',
     content: () => `
       <div class="highlight-box"><div class="hb-label">Prinsip Identifikasi Risiko (PP No. 60/2008 Pasal 13-14)</div>
-      <p>Identifikasi risiko dilakukan menggunakan metodologi yang sesuai untuk tujuan instansi secara <strong>komprehensif</strong> — mencakup seluruh proses bisnis, unit kerja, dan tingkatan tujuan organisasi.</p></div>
-      <p style="font-size:14px; font-weight:600; color:var(--navy); margin-bottom:10px;">Teknik Identifikasi Risiko:</p>
+      <p>Identifikasi risiko dilakukan menggunakan metodologi yang sesuai untuk tujuan instansi secara <strong>komprehensif</strong> – mencakup seluruh proses bisnis, unit kerja, dan tingkatan tujuan organisasi.</p></div>
       <ul class="content-list">
         <li><span class="bullet">📋</span><span><strong>Workshop Risiko</strong> – Melibatkan pemilik proses, pelaksana, dan ahli; brainstorming terstruktur untuk mengidentifikasi seluruh risiko pada setiap proses bisnis</span></li>
-        <li><span class="bullet">📊</span><span><strong>Review Dokumen</strong> – Analisis laporan audit internal/BPK, laporan kinerja tahun lalu, pengaduan masyarakat, dan laporan insiden untuk mengidentifikasi risiko historis</span></li>
-        <li><span class="bullet">🗣️</span><span><strong>Wawancara & FGD</strong> – Mendapatkan perspektif dari personel yang langsung bersentuhan dengan proses; mengungkap risiko tersembunyi yang tidak tampak dari dokumen</span></li>
+        <li><span class="bullet">📊</span><span><strong>Review Dokumen</strong> – Analisis laporan audit, laporan kinerja, pengaduan masyarakat, dan laporan insiden untuk mengidentifikasi risiko historis</span></li>
+        <li><span class="bullet">🗣</span><span><strong>Wawancara & FGD</strong> – Mendapatkan perspektif dari personel yang langsung bersentuhan dengan proses; mengungkap risiko tersembunyi</span></li>
         <li><span class="bullet">🔄</span><span><strong>Analisis Proses Bisnis</strong> – Memetakan seluruh proses bisnis dari awal hingga akhir; mengidentifikasi titik-titik rawan risiko pada setiap tahapan</span></li>
       </ul>
     `
   },
   {
-    module: 'Modul 3', topic: 'Identifikasi Risiko, Penyebab, Dampak & Kategori',
+    module: 'Modul 3', topic: 'Identifikasi Risiko, Penyebab, Dampak & Kategori Risiko',
     title: 'Penyebab, Dampak & Kategori Risiko',
     subtitle: 'Menganalisis akar penyebab dan mengklasifikasikan risiko untuk penanganan yang tepat',
-    icon: '🗂️', iconLabel: 'Kategori',
+    icon: '📂', iconLabel: 'Kategori',
     content: () => `
       <div class="highlight-box"><div class="hb-label">Struktur Pernyataan Risiko yang Baik</div>
-      <p>Pernyataan risiko yang efektif memuat: <strong>[Sebab] mengakibatkan [Risiko/Peristiwa], berdampak pada [Dampak terhadap tujuan]</strong>. Formulasi yang tepat memudahkan penetapan pengendalian yang relevan.</p></div>
-      <p style="font-size:14px; font-weight:600; color:var(--navy); margin-bottom:10px;">Kategori Risiko Instansi Pemerintah:</p>
+      <p>Pernyataan risiko yang efektif memuat: <strong>[Sebab] mengakibatkan [Risiko/Peristiwa], berdampak pada [Dampak terhadap tujuan]</strong>. Formulasi tepat memudahkan penetapan pengendalian yang relevan.</p></div>
       <div class="info-grid">
         <div class="info-card"><div class="ic-icon">🎯</div><div class="ic-title">Risiko Strategis</div><div class="ic-desc">Risiko yang mempengaruhi pencapaian tujuan strategis/misi instansi; dampak jangka panjang dan berskala besar</div></div>
         <div class="info-card"><div class="ic-icon">⚙️</div><div class="ic-title">Risiko Operasional</div><div class="ic-desc">Risiko akibat kegagalan proses, sistem, atau SDM dalam menjalankan operasi sehari-hari</div></div>
@@ -785,74 +775,68 @@ const SLIDES = [
       </div>
     `
   },
-
-  // ══════════════════════════════════════
-  // MODUL 4: PENILAIAN RISIKO
-  // ══════════════════════════════════════
+  // MODUL 4
   {
-    module: 'Modul 4', topic: 'Penilaian Risiko: Kemungkinan, Dampak & Level',
+    module: 'Modul 4', topic: 'Penilaian Risiko: Kemungkinan, Dampak & Level Risiko',
     title: 'Analisis Risiko: Kemungkinan dan Dampak',
     subtitle: 'Mengukur risiko secara kualitatif dan kuantitatif untuk penetapan prioritas penanganan',
     icon: '📊', iconLabel: 'Analisis',
     content: () => `
       <div class="highlight-box"><div class="hb-label">PP No. 60/2008 Pasal 16 – Analisis Risiko</div>
-      <p>Analisis risiko dilaksanakan untuk menentukan <strong>dampak dari risiko yang telah diidentifikasi terhadap pencapaian tujuan instansi</strong>. Pimpinan menerapkan prinsip kehati-hatian dalam menetapkan tingkat risiko yang diterima.</p></div>
+      <p>Analisis risiko dilaksanakan untuk menentukan <strong>dampak dari risiko yang telah diidentifikasi terhadap pencapaian tujuan instansi</strong>.</p></div>
       <div class="info-grid">
-        <div class="info-card"><div class="ic-icon">📈</div><div class="ic-title">Kemungkinan (Likelihood)</div><div class="ic-desc">Seberapa mungkin risiko terjadi: <br>1=Sangat Rendah (≤10%), 2=Rendah (11-30%), 3=Sedang (31-60%), 4=Tinggi (61-85%), 5=Sangat Tinggi (>85%)</div></div>
-        <div class="info-card"><div class="ic-icon">💥</div><div class="ic-title">Dampak (Impact)</div><div class="ic-desc">Seberapa besar pengaruh jika risiko terjadi: <br>1=Tidak Signifikan, 2=Minor, 3=Moderat, 4=Signifikan, 5=Katastrofis</div></div>
-        <div class="info-card"><div class="ic-icon">🔢</div><div class="ic-title">Level Risiko</div><div class="ic-desc">Level Risiko = Kemungkinan × Dampak; menghasilkan skor 1-25 yang dipetakan ke kategori: Rendah, Sedang, Tinggi, Sangat Tinggi</div></div>
-        <div class="info-card"><div class="ic-icon">🗺️</div><div class="ic-title">Heat Map Risiko</div><div class="ic-desc">Visualisasi posisi risiko pada matriks 5x5; risiko di zona merah = prioritas penanganan segera dan intensif</div></div>
+        <div class="info-card"><div class="ic-icon">📈</div><div class="ic-title">Kemungkinan (Likelihood)</div><div class="ic-desc">Seberapa mungkin risiko terjadi: 1=Sangat Rendah (10%), 2=Rendah (30%), 3=Sedang (60%), 4=Tinggi (85%), 5=Sangat Tinggi (lebih dari 85%)</div></div>
+        <div class="info-card"><div class="ic-icon">💥</div><div class="ic-title">Dampak (Impact)</div><div class="ic-desc">Seberapa besar pengaruh jika risiko terjadi: 1=Tidak Signifikan, 2=Minor, 3=Moderat, 4=Signifikan, 5=Katastrofis</div></div>
+        <div class="info-card"><div class="ic-icon">🔢</div><div class="ic-title">Level Risiko</div><div class="ic-desc">Level Risiko = Kemungkinan x Dampak; menghasilkan skor 1-25 yang dipetakan ke kategori: Rendah, Sedang, Tinggi, Sangat Tinggi</div></div>
+        <div class="info-card"><div class="ic-icon">🗺</div><div class="ic-title">Heat Map Risiko</div><div class="ic-desc">Visualisasi posisi risiko pada matriks 5x5; risiko di zona merah = prioritas penanganan segera dan intensif</div></div>
       </div>
       <div class="highlight-box" style="border-left-color:var(--gold); background:var(--gold-light);">
         <div class="hb-label" style="color:var(--gold-dark);">Inherent Risk vs Residual Risk</div>
-        <p style="color:var(--navy);"><strong>Inherent Risk</strong> = level risiko sebelum pengendalian | <strong>Residual Risk</strong> = level risiko setelah pengendalian diterapkan. Pengendalian yang efektif menurunkan residual risk ke level yang dapat diterima.</p>
+        <p style="color:var(--navy);"><strong>Inherent Risk</strong> = level risiko sebelum pengendalian | <strong>Residual Risk</strong> = level risiko setelah pengendalian diterapkan.</p>
       </div>
     `
   },
   {
-    module: 'Modul 4', topic: 'Penilaian Risiko: Kemungkinan, Dampak & Level',
+    module: 'Modul 4', topic: 'Penilaian Risiko: Kemungkinan, Dampak & Level Risiko',
     title: 'Prioritas Risiko & Selera Risiko',
     subtitle: 'Menetapkan risiko mana yang perlu ditangani dan bagaimana menentukannya',
     icon: '🎯', iconLabel: 'Prioritas',
     content: () => `
       <ul class="content-list">
-        <li><span class="bullet">🔴</span><span><strong>Risiko Sangat Tinggi (Merah)</strong> – Level 15-25: penanganan segera dan intensif; dipantau langsung oleh pimpinan tertinggi; memerlukan sumber daya khusus</span></li>
-        <li><span class="bullet">🟠</span><span><strong>Risiko Tinggi (Oranye)</strong> – Level 8-14: penanganan terencana dalam waktu dekat; dipantau oleh manajemen senior; rencana tindak pengendalian harus spesifik</span></li>
-        <li><span class="bullet">🟡</span><span><strong>Risiko Sedang (Kuning)</strong> – Level 4-7: ditangani dalam siklus perencanaan normal; pemantauan rutin; pengendalian yang ada perlu dievaluasi kecukupannya</span></li>
-        <li><span class="bullet">🟢</span><span><strong>Risiko Rendah (Hijau)</strong> – Level 1-3: dapat diterima; cukup dipantau secara rutin; tidak memerlukan tindakan pengendalian tambahan yang signifikan</span></li>
+        <li><span class="bullet">🔴</span><span><strong>Risiko Sangat Tinggi (Level 15-25)</strong> – Penanganan segera dan intensif; dipantau langsung oleh pimpinan tertinggi; memerlukan sumber daya khusus</span></li>
+        <li><span class="bullet">🟠</span><span><strong>Risiko Tinggi (Level 8-14)</strong> – Penanganan terencana dalam waktu dekat; dipantau oleh manajemen senior; rencana tindak pengendalian harus spesifik</span></li>
+        <li><span class="bullet">🟡</span><span><strong>Risiko Sedang (Level 4-7)</strong> – Ditangani dalam siklus perencanaan normal; pemantauan rutin; pengendalian yang ada perlu dievaluasi kecukupannya</span></li>
+        <li><span class="bullet">🟢</span><span><strong>Risiko Rendah (Level 1-3)</strong> – Dapat diterima; cukup dipantau secara rutin; tidak memerlukan tindakan pengendalian tambahan yang signifikan</span></li>
       </ul>
       <div class="highlight-box" style="border-left-color:var(--navy-light);">
         <div class="hb-label">Selera Risiko (Risk Appetite)</div>
-        <p>Selera risiko adalah jumlah dan jenis risiko yang bersedia diterima organisasi dalam upaya mencapai tujuan. Ditetapkan oleh pimpinan dalam dokumen kebijakan manajemen risiko; menjadi batas toleransi dalam pengambilan keputusan.</p>
+        <p>Selera risiko adalah jumlah dan jenis risiko yang bersedia diterima organisasi dalam upaya mencapai tujuan. Ditetapkan oleh pimpinan dalam dokumen kebijakan manajemen risiko.</p>
       </div>
     `
   },
-
-  // ══════════════════════════════════════
-  // MODUL 5: RTP & MITIGASI
-  // ══════════════════════════════════════
+  // MODUL 5
   {
-    module: 'Modul 5', topic: 'Rencana Tindak Pengendalian & Mitigasi',
+    module: 'Modul 5', topic: 'Rencana Tindak Pengendalian & Mitigasi Risiko',
     title: 'Rencana Tindak Pengendalian (RTP)',
     subtitle: 'Menyusun respons risiko dan kegiatan pengendalian yang efektif dan terukur',
-    icon: '🛡️', iconLabel: 'RTP',
+    icon: '🛡', iconLabel: 'RTP',
     content: () => `
       <div class="highlight-box"><div class="hb-label">4 Strategi Respons Risiko</div>
       <p>Setelah risiko dinilai, pimpinan harus memilih strategi respons yang paling tepat berdasarkan level risiko, biaya pengendalian, dan selera risiko organisasi.</p></div>
       <ul class="content-list">
-        <li><span class="bullet">🚫</span><span><strong>Hindari (Avoid)</strong> – Menghentikan aktivitas yang menimbulkan risiko; digunakan untuk risiko sangat tinggi yang tidak dapat dimitigasi ke level yang dapat diterima</span></li>
-        <li><span class="bullet">🔄</span><span><strong>Pindahkan (Transfer/Share)</strong> – Mengalihkan risiko kepada pihak lain: asuransi, outsourcing, kontrak dengan klausul tanggung jawab; risiko keuangan/kerugian</span></li>
-        <li><span class="bullet">🛡️</span><span><strong>Kurangi (Mitigate)</strong> – Menurunkan kemungkinan dan/atau dampak risiko melalui pengendalian preventif, detektif, dan korektif yang terencana</span></li>
-        <li><span class="bullet">✅</span><span><strong>Terima (Accept)</strong> – Menerima risiko apa adanya; digunakan untuk risiko rendah di mana biaya pengendalian melebihi manfaatnya; didokumentasikan secara formal</span></li>
+        <li><span class="bullet">🚫</span><span><strong>Hindari (Avoid)</strong> – Menghentikan aktivitas yang menimbulkan risiko; digunakan untuk risiko sangat tinggi yang tidak dapat dimitigasi</span></li>
+        <li><span class="bullet">🔄</span><span><strong>Pindahkan (Transfer/Share)</strong> – Mengalihkan risiko kepada pihak lain: asuransi, outsourcing, kontrak dengan klausul tanggung jawab</span></li>
+        <li><span class="bullet">🛡</span><span><strong>Kurangi (Mitigate)</strong> – Menurunkan kemungkinan dan/atau dampak risiko melalui pengendalian preventif, detektif, dan korektif yang terencana</span></li>
+        <li><span class="bullet">✅</span><span><strong>Terima (Accept)</strong> – Menerima risiko apa adanya; digunakan untuk risiko rendah di mana biaya pengendalian melebihi manfaatnya</span></li>
       </ul>
       <div class="highlight-box" style="border-left-color:var(--green); background:var(--green-light);">
         <div class="hb-label" style="color:#166534;">Komponen RTP yang Baik</div>
-        <p style="color:#166534;">Setiap RTP memuat: deskripsi risiko, strategi respons, kegiatan pengendalian spesifik, PIC (penanggung jawab), target waktu pelaksanaan, anggaran yang dibutuhkan, dan indikator keberhasilan yang terukur.</p>
+        <p style="color:#166534;">Setiap RTP memuat: deskripsi risiko, strategi respons, kegiatan pengendalian spesifik, PIC, target waktu, anggaran yang dibutuhkan, dan indikator keberhasilan yang terukur.</p>
       </div>
     `
   },
   {
-    module: 'Modul 5', topic: 'Rencana Tindak Pengendalian & Mitigasi',
+    module: 'Modul 5', topic: 'Rencana Tindak Pengendalian & Mitigasi Risiko',
     title: 'Jenis Pengendalian & Implementasi Mitigasi',
     subtitle: 'Preventif, detektif, dan korektif – serta cara mengintegrasikan RTP ke dalam perencanaan',
     icon: '⚙️', iconLabel: 'Pengendalian',
@@ -862,29 +846,26 @@ const SLIDES = [
         <div class="info-card"><div class="ic-icon">🔍</div><div class="ic-title">Pengendalian Detektif</div><div class="ic-desc">Mendeteksi risiko yang sudah terjadi: rekonsiliasi, audit internal, monitoring laporan keuangan, review manajemen berkala</div></div>
         <div class="info-card"><div class="ic-icon">🔧</div><div class="ic-title">Pengendalian Korektif</div><div class="ic-desc">Memperbaiki akibat risiko yang terjadi: tindakan perbaikan, prosedur pemulihan, update kebijakan, sanksi</div></div>
         <div class="info-card"><div class="ic-icon">📋</div><div class="ic-title">Integrasi ke Perencanaan</div><div class="ic-desc">RTP diintegrasikan ke dokumen perencanaan (Renstra, Renja, DPA); anggaran pengendalian tersedia; kinerja pengendalian dimonitor</div></div>
-        <div class="info-card"><div class="ic-icon">💰</div><div class="ic-title">Cost-Benefit Analysis</div><div class="ic-desc">Biaya pengendalian harus proporsional dengan potensi kerugian akibat risiko; pengendalian berlebihan (over-control) sama tidak efisiennya dengan under-control</div></div>
+        <div class="info-card"><div class="ic-icon">💰</div><div class="ic-title">Cost-Benefit Analysis</div><div class="ic-desc">Biaya pengendalian harus proporsional dengan potensi kerugian akibat risiko; over-control sama tidak efisiennya dengan under-control</div></div>
         <div class="info-card"><div class="ic-icon">👤</div><div class="ic-title">Tanggung Jawab Pengendalian</div><div class="ic-desc">Setiap pengendalian memiliki PIC yang jelas; pemilik risiko bertanggung jawab memastikan pengendalian dijalankan efektif</div></div>
       </div>
     `
   },
-
-  // ══════════════════════════════════════
-  // MODUL 6: PEMANTAUAN & EVALUASI
-  // ══════════════════════════════════════
+  // MODUL 6
   {
     module: 'Modul 6', topic: 'Pemantauan, Evaluasi & Pelaporan Risiko',
     title: 'Pemantauan Risiko & Efektivitas Pengendalian',
     subtitle: 'Mekanisme monitoring yang efektif untuk memastikan pengendalian berjalan sesuai rencana',
     icon: '📡', iconLabel: 'Pemantauan',
     content: () => `
-      <div class="highlight-box"><div class="hb-label">Klausul Pemantauan – PP No. 60/2008 Pasal 43-47</div>
+      <div class="highlight-box"><div class="hb-label">Pemantauan SPIP – PP No. 60/2008 Pasal 43-47</div>
       <p>Pemantauan berkelanjutan dilakukan melalui kegiatan pengelolaan rutin, supervisi, rekonsiliasi, dan tindakan lain yang dilakukan pegawai dalam melaksanakan tugasnya sehari-hari.</p></div>
       <ul class="content-list">
-        <li><span class="bullet">📊</span><span><strong>Pemantauan Berkelanjutan (Ongoing)</strong> – Dilakukan dalam proses bisnis sehari-hari; mencakup supervisi langsung, rekonsiliasi, dan verifikasi progres pelaksanaan RTP secara reguler</span></li>
-        <li><span class="bullet">🔍</span><span><strong>Evaluasi Terpisah (Separate Evaluation)</strong> – Dilakukan oleh APIP secara periodik; audit berbasis risiko; penilaian maturitas SPIP tahunan oleh BPKP</span></li>
-        <li><span class="bullet">📈</span><span><strong>Indikator Pemantauan</strong> – KPI pengendalian: tingkat penyelesaian RTP, jumlah temuan audit yang berulang, efektivitas pengendalian, waktu penyelesaian tindak lanjut</span></li>
-        <li><span class="bullet">🚨</span><span><strong>Early Warning System</strong> – Penetapan ambang batas (threshold) yang memicu eskalasi; peringatan dini kepada pimpinan jika pengendalian menunjukkan tanda-tanda kegagalan</span></li>
-        <li><span class="bullet">🔄</span><span><strong>Pembaruan Register Risiko</strong> – Register risiko diperbarui minimal setahun sekali atau saat ada perubahan signifikan pada konteks, risiko, atau pengendalian yang ada</span></li>
+        <li><span class="bullet">📊</span><span><strong>Pemantauan Berkelanjutan</strong> – Dilakukan dalam proses bisnis sehari-hari; mencakup supervisi langsung, rekonsiliasi, dan verifikasi progres RTP secara reguler</span></li>
+        <li><span class="bullet">🔍</span><span><strong>Evaluasi Terpisah</strong> – Dilakukan oleh APIP secara periodik; audit berbasis risiko; penilaian maturitas SPIP tahunan oleh BPKP</span></li>
+        <li><span class="bullet">📈</span><span><strong>Indikator Pemantauan</strong> – KPI pengendalian: tingkat penyelesaian RTP, jumlah temuan audit berulang, efektivitas pengendalian</span></li>
+        <li><span class="bullet">🚨</span><span><strong>Early Warning System</strong> – Penetapan ambang batas yang memicu eskalasi; peringatan dini kepada pimpinan jika pengendalian menunjukkan tanda-tanda kegagalan</span></li>
+        <li><span class="bullet">🔄</span><span><strong>Pembaruan Register Risiko</strong> – Register risiko diperbarui minimal setahun sekali atau saat ada perubahan signifikan</span></li>
       </ul>
     `
   },
@@ -895,35 +876,32 @@ const SLIDES = [
     icon: '📋', iconLabel: 'Pelaporan',
     content: () => `
       <div class="info-grid">
-        <div class="info-card"><div class="ic-icon">📅</div><div class="ic-title">Frekuensi Pelaporan</div><div class="ic-desc">Bulanan untuk risiko tinggi/sangat tinggi; triwulanan untuk risiko sedang; semesteran untuk risiko rendah; situasional untuk risiko baru yang muncul</div></div>
-        <div class="info-card"><div class="ic-icon">📊</div><div class="ic-title">Konten Laporan Risiko</div><div class="ic-desc">Status risiko (profil risiko terkini), progres RTP, perubahan level risiko, eskalasi risiko yang meningkat, dan rekomendasi tindak lanjut</div></div>
-        <div class="info-card"><div class="ic-icon">👤</div><div class="ic-title">Pelaporan kepada Pimpinan</div><div class="ic-desc">Laporan eksekutif ringkas untuk pimpinan tertinggi; laporan detail untuk manajemen operasional; format disesuaikan dengan kebutuhan pengambil keputusan</div></div>
-        <div class="info-card"><div class="ic-icon">📢</div><div class="ic-title">Komunikasi Risiko</div><div class="ic-desc">Informasi risiko dikomunikasikan secara tepat waktu ke seluruh unit yang berkepentingan; transparansi membangun budaya sadar risiko</div></div>
+        <div class="info-card"><div class="ic-icon">📅</div><div class="ic-title">Frekuensi Pelaporan</div><div class="ic-desc">Bulanan untuk risiko tinggi/sangat tinggi; triwulanan untuk risiko sedang; semesteran untuk risiko rendah</div></div>
+        <div class="info-card"><div class="ic-icon">📊</div><div class="ic-title">Konten Laporan Risiko</div><div class="ic-desc">Status risiko terkini, progres RTP, perubahan level risiko, eskalasi risiko yang meningkat, dan rekomendasi tindak lanjut</div></div>
+        <div class="info-card"><div class="ic-icon">👤</div><div class="ic-title">Pelaporan kepada Pimpinan</div><div class="ic-desc">Laporan eksekutif ringkas untuk pimpinan tertinggi; laporan detail untuk manajemen operasional</div></div>
+        <div class="info-card"><div class="ic-icon">📢</div><div class="ic-title">Komunikasi Risiko</div><div class="ic-desc">Informasi risiko dikomunikasikan secara tepat waktu ke seluruh unit yang berkepentingan untuk membangun budaya sadar risiko</div></div>
       </div>
       <div class="highlight-box" style="border-left-color:var(--gold); background:var(--gold-light);">
         <div class="hb-label" style="color:var(--gold-dark);">Laporan Manajemen Risiko 2025</div>
-        <p style="color:var(--navy);">Setiap instansi pemerintah wajib menyusun Laporan Pelaksanaan Pengelolaan Risiko (Manajemen Risiko) secara berkala berdasarkan PP No. 60/2008 sebagai bukti pelaksanaan SPIP dan sebagai dasar penilaian maturitas oleh BPKP.</p>
+        <p style="color:var(--navy);">Setiap instansi pemerintah wajib menyusun Laporan Pelaksanaan Pengelolaan Risiko secara berkala berdasarkan PP No. 60/2008 sebagai bukti pelaksanaan SPIP dan dasar penilaian maturitas oleh BPKP.</p>
       </div>
     `
   },
-
-  // ══════════════════════════════════════
-  // MODUL 7: STUDI KASUS MATRIKS RISIKO
-  // ══════════════════════════════════════
+  // MODUL 7
   {
     module: 'Modul 7', topic: 'Studi Kasus Penyusunan Matriks Risiko Unit Kerja',
     title: 'Langkah Penyusunan Matriks Risiko Unit Kerja',
     subtitle: 'Panduan praktis step-by-step menyusun register dan matriks risiko unit kerja',
     icon: '📋', iconLabel: 'Matriks',
     content: () => `
-      <div class="slide-visual" style="min-height:100px;"><div class="slide-visual-content"><div>📋 🗺️ ✅</div><h3>Menyusun Matriks Risiko Unit Kerja</h3></div></div>
+      <div class="slide-visual" style="min-height:100px;"><div class="slide-visual-content"><div>📋 🗺 ✅</div><h3>Menyusun Matriks Risiko Unit Kerja</h3></div></div>
       <ul class="content-list">
-        <li><span class="bullet">①</span><span><strong>Tetapkan Tujuan & Sasaran</strong> – Identifikasi tujuan/sasaran unit kerja dari dokumen Renstra, Renja, atau PK (Perjanjian Kinerja) yang berlaku</span></li>
-        <li><span class="bullet">②</span><span><strong>Identifikasi Risiko per Sasaran</strong> – Untuk setiap sasaran, identifikasi risiko yang dapat menghambat pencapaiannya menggunakan teknik workshop/FGD/review dokumen</span></li>
-        <li><span class="bullet">③</span><span><strong>Rumuskan Pernyataan Risiko</strong> – Format: "[Sebab] → [Risiko] → [Dampak pada sasaran]"; pastikan jelas, spesifik, dan dapat dikelola</span></li>
-        <li><span class="bullet">④</span><span><strong>Nilai Kemungkinan & Dampak</strong> – Gunakan skala 1-5 untuk kemungkinan dan dampak; hitung level risiko (inherent); petakan pada heat map</span></li>
-        <li><span class="bullet">⑤</span><span><strong>Nilai Pengendalian Existing</strong> – Evaluasi pengendalian yang sudah ada; hitung residual risk; identifikasi gap pengendalian yang perlu ditutup</span></li>
-        <li><span class="bullet">⑥</span><span><strong>Susun RTP</strong> – Tetapkan pengendalian tambahan untuk menutup gap; pilih strategi respons; tetapkan PIC, waktu, dan anggaran</span></li>
+        <li><span class="bullet">1</span><span><strong>Tetapkan Tujuan & Sasaran</strong> – Identifikasi tujuan/sasaran unit kerja dari dokumen Renstra, Renja, atau PK (Perjanjian Kinerja) yang berlaku</span></li>
+        <li><span class="bullet">2</span><span><strong>Identifikasi Risiko per Sasaran</strong> – Untuk setiap sasaran, identifikasi risiko yang dapat menghambat pencapaiannya menggunakan teknik workshop/FGD/review dokumen</span></li>
+        <li><span class="bullet">3</span><span><strong>Rumuskan Pernyataan Risiko</strong> – Format: "[Sebab] menyebabkan [Risiko] yang berdampak pada [Sasaran]"; pastikan jelas dan spesifik</span></li>
+        <li><span class="bullet">4</span><span><strong>Nilai Kemungkinan & Dampak</strong> – Gunakan skala 1-5; hitung level risiko (inherent); petakan pada heat map</span></li>
+        <li><span class="bullet">5</span><span><strong>Nilai Pengendalian yang Ada</strong> – Evaluasi pengendalian existing; hitung residual risk; identifikasi gap pengendalian</span></li>
+        <li><span class="bullet">6</span><span><strong>Susun RTP</strong> – Tetapkan pengendalian tambahan; pilih strategi respons; tetapkan PIC, waktu, dan anggaran</span></li>
       </ul>
     `
   },
@@ -936,10 +914,10 @@ const SLIDES = [
       <div class="highlight-box"><div class="hb-label">Sasaran Contoh: Meningkatkan Kompetensi ASN Perdagangan</div>
       <p>Target: 500 ASN Kemendag mendapat pelatihan kompetensi di tahun 2026</p></div>
       <ul class="content-list">
-        <li><span class="bullet">R1</span><span><strong>Risiko:</strong> Anggaran pelatihan terpotong efisiensi → <em>dampak:</em> target jumlah peserta tidak tercapai | KL: 3×DM: 4 = <strong>Level 12 (Tinggi)</strong></span></li>
-        <li><span class="bullet">R2</span><span><strong>Risiko:</strong> Narasumber/fasilitator tidak hadir mendadak → <em>dampak:</em> pelatihan tertunda atau kualitas rendah | KL: 2×DM: 3 = <strong>Level 6 (Sedang)</strong></span></li>
-        <li><span class="bullet">R3</span><span><strong>Risiko:</strong> Platform e-learning mengalami gangguan teknis → <em>dampak:</em> peserta tidak dapat mengakses materi | KL: 3×DM: 3 = <strong>Level 9 (Tinggi)</strong></span></li>
-        <li><span class="bullet">R4</span><span><strong>Risiko:</strong> Peserta tidak menyelesaikan pelatihan (dropout) → <em>dampak:</em> kompetensi tidak meningkat, anggaran terbuang | KL: 4×DM: 3 = <strong>Level 12 (Tinggi)</strong></span></li>
+        <li><span class="bullet">R1</span><span><strong>Risiko:</strong> Anggaran pelatihan terpotong efisiensi – <em>dampak:</em> target jumlah peserta tidak tercapai | Kemungkinan 3 x Dampak 4 = <strong>Level 12 (Tinggi)</strong></span></li>
+        <li><span class="bullet">R2</span><span><strong>Risiko:</strong> Narasumber tidak hadir mendadak – <em>dampak:</em> pelatihan tertunda atau kualitas rendah | Kemungkinan 2 x Dampak 3 = <strong>Level 6 (Sedang)</strong></span></li>
+        <li><span class="bullet">R3</span><span><strong>Risiko:</strong> Platform e-learning mengalami gangguan teknis – <em>dampak:</em> peserta tidak dapat mengakses materi | Kemungkinan 3 x Dampak 3 = <strong>Level 9 (Tinggi)</strong></span></li>
+        <li><span class="bullet">R4</span><span><strong>Risiko:</strong> Peserta tidak menyelesaikan pelatihan (dropout) – <em>dampak:</em> kompetensi tidak meningkat | Kemungkinan 4 x Dampak 3 = <strong>Level 12 (Tinggi)</strong></span></li>
       </ul>
       <div style="background:var(--navy); color:white; border-radius:var(--radius-sm); padding:16px; text-align:center; margin-top:14px;">
         <div style="font-size:15px; font-weight:700; font-family:'Lora',serif;">"Manajemen Risiko adalah Investasi untuk Keberhasilan Kinerja"</div>
@@ -952,81 +930,21 @@ const SLIDES = [
 //  QUIZ DATA (15 Soal)
 // =============================================
 const QUIZ_QUESTIONS = [
-  {
-    q: "PP No. 60 Tahun 2008 tentang SPIP didasarkan pada konsep pengendalian intern yang dikembangkan oleh...",
-    options: ["ISO 31000","COSO (Committee of Sponsoring Organizations of the Treadway Commission)","INTOSAI","Basel Committee"],
-    answer: 1
-  },
-  {
-    q: "Lima unsur SPIP berdasarkan PP No. 60/2008 adalah...",
-    options: ["Perencanaan, Pelaksanaan, Pelaporan, Evaluasi, Tindak Lanjut","Lingkungan Pengendalian, Penilaian Risiko, Kegiatan Pengendalian, Informasi & Komunikasi, Pemantauan","Kepemimpinan, Manajemen SDM, Keuangan, Operasional, Kepatuhan","Identifikasi, Analisis, Evaluasi, Penanganan, Monitoring"],
-    answer: 1
-  },
-  {
-    q: "Peraturan BPKP yang mengatur Penilaian Maturitas SPIP Terintegrasi adalah...",
-    options: ["Perka BPKP No. 3/2019","Perka BPKP No. 5/2021","Perka BPKP No. 7/2020","Perka BPKP No. 2/2022"],
-    answer: 1
-  },
-  {
-    q: "Dalam SPIP Terintegrasi, semakin baik pengelolaan risiko maka...",
-    options: ["Semakin besar anggaran yang dibutuhkan","Semakin baik pula penyelenggaraan SPIP dan tata kelola pemerintahan","Semakin banyak pegawai yang dibutuhkan","Semakin kompleks prosedur yang harus diikuti"],
-    answer: 1
-  },
-  {
-    q: "Pernyataan risiko yang baik memiliki struktur...",
-    options: ["[Risiko] → [Pengendalian] → [Hasil]","[Sasaran] → [Indikator] → [Target]","[Sebab] → [Risiko/Peristiwa] → [Dampak pada tujuan]","[Identifikasi] → [Analisis] → [Respons]"],
-    answer: 2
-  },
-  {
-    q: "Kategori risiko yang menggambarkan potensi kerusakan nama baik instansi yang berdampak pada kepercayaan publik disebut...",
-    options: ["Risiko Strategis","Risiko Operasional","Risiko Reputasi","Risiko Kepatuhan"],
-    answer: 2
-  },
-  {
-    q: "Jika kemungkinan risiko = 3 dan dampak = 4, maka level risiko adalah...",
-    options: ["7 (Tinggi)","8 (Tinggi)","12 (Tinggi)","14 (Sangat Tinggi)"],
-    answer: 2
-  },
-  {
-    q: "Strategi respons risiko yang paling tepat untuk risiko dengan level sangat tinggi yang tidak dapat dimitigasi adalah...",
-    options: ["Terima (Accept)","Pindahkan (Transfer)","Hindari (Avoid)","Kurangi (Mitigate)"],
-    answer: 2
-  },
-  {
-    q: "Pengendalian yang bertujuan mencegah risiko sebelum terjadi disebut...",
-    options: ["Pengendalian Detektif","Pengendalian Preventif","Pengendalian Korektif","Pengendalian Kompensatif"],
-    answer: 1
-  },
-  {
-    q: "Selera risiko (risk appetite) dalam konteks SPIP dan manajemen risiko adalah...",
-    options: ["Jumlah risiko yang sudah terjadi dalam suatu periode","Tingkat risiko yang bersedia diterima organisasi dalam mengejar tujuan, ditetapkan oleh pimpinan","Nilai kerugian maksimum yang dapat ditanggung instansi","Target pengurangan risiko yang ingin dicapai"],
-    answer: 1
-  },
-  {
-    q: "Residual risk dalam konteks penilaian risiko adalah...",
-    options: ["Total risiko yang dihadapi instansi sebelum pengendalian","Level risiko yang tersisa setelah pengendalian yang ada diperhitungkan","Risiko yang sudah dihapus dari register risiko","Risiko yang berasal dari faktor eksternal yang tidak dapat dikendalikan"],
-    answer: 1
-  },
-  {
-    q: "Pemantauan SPIP yang dilakukan oleh APIP secara periodik disebut...",
-    options: ["Pemantauan Berkelanjutan (Ongoing Monitoring)","Evaluasi Terpisah (Separate Evaluation)","Self-Assessment Pengendalian","Tinjauan Manajemen Rutin"],
-    answer: 1
-  },
-  {
-    q: "Komponen yang wajib ada dalam Rencana Tindak Pengendalian (RTP) yang baik meliputi...",
-    options: ["Hanya deskripsi risiko dan pengendalian yang dipilih","Deskripsi risiko, strategi respons, kegiatan pengendalian, PIC, target waktu, anggaran, dan indikator keberhasilan","Nama pejabat yang bertanggung jawab dan anggaran saja","Daftar pengendalian yang sudah ada tanpa rencana perbaikan"],
-    answer: 1
-  },
-  {
-    q: "Laporan Pelaksanaan Pengelolaan Risiko (Manajemen Risiko) instansi pemerintah didasarkan pada amanat...",
-    options: ["UU No. 17/2003 tentang Keuangan Negara","PP No. 60/2008 tentang SPIP Pasal 13-17","Perka BPKP No. 5/2021 tentang Penilaian Maturitas","Peraturan Mendagri No. 77/2020"],
-    answer: 1
-  },
-  {
-    q: "Frekuensi pelaporan yang tepat untuk risiko dengan level sangat tinggi adalah...",
-    options: ["Sekali setahun","Setiap semester","Setiap triwulan","Setiap bulan atau bahkan lebih sering sesuai kebutuhan"],
-    answer: 3
-  }
+  { q: "PP No. 60 Tahun 2008 tentang SPIP didasarkan pada konsep pengendalian intern yang dikembangkan oleh...", options: ["ISO 31000","COSO (Committee of Sponsoring Organizations of the Treadway Commission)","INTOSAI","Basel Committee"], answer: 1 },
+  { q: "Lima unsur SPIP berdasarkan PP No. 60/2008 adalah...", options: ["Perencanaan, Pelaksanaan, Pelaporan, Evaluasi, Tindak Lanjut","Lingkungan Pengendalian, Penilaian Risiko, Kegiatan Pengendalian, Informasi & Komunikasi, Pemantauan","Kepemimpinan, Manajemen SDM, Keuangan, Operasional, Kepatuhan","Identifikasi, Analisis, Evaluasi, Penanganan, Monitoring"], answer: 1 },
+  { q: "Peraturan BPKP yang mengatur Penilaian Maturitas SPIP Terintegrasi adalah...", options: ["Perka BPKP No. 3/2019","Perka BPKP No. 5/2021","Perka BPKP No. 7/2020","Perka BPKP No. 2/2022"], answer: 1 },
+  { q: "Dalam SPIP Terintegrasi, semakin baik pengelolaan risiko maka...", options: ["Semakin besar anggaran yang dibutuhkan","Semakin baik pula penyelenggaraan SPIP dan tata kelola pemerintahan","Semakin banyak pegawai yang dibutuhkan","Semakin kompleks prosedur yang harus diikuti"], answer: 1 },
+  { q: "Pernyataan risiko yang baik memiliki struktur...", options: ["[Risiko] maka [Pengendalian]","[Sasaran] lalu [Indikator]","[Sebab] mengakibatkan [Risiko], berdampak pada [Tujuan]","[Identifikasi] lalu [Analisis]"], answer: 2 },
+  { q: "Kategori risiko yang menggambarkan potensi kerusakan nama baik instansi adalah...", options: ["Risiko Strategis","Risiko Operasional","Risiko Reputasi","Risiko Kepatuhan"], answer: 2 },
+  { q: "Jika kemungkinan risiko = 3 dan dampak = 4, maka level risiko adalah...", options: ["7","8","12","14"], answer: 2 },
+  { q: "Strategi respons risiko yang paling tepat untuk risiko sangat tinggi yang tidak dapat dimitigasi adalah...", options: ["Terima (Accept)","Pindahkan (Transfer)","Hindari (Avoid)","Kurangi (Mitigate)"], answer: 2 },
+  { q: "Pengendalian yang bertujuan mencegah risiko sebelum terjadi disebut...", options: ["Pengendalian Detektif","Pengendalian Preventif","Pengendalian Korektif","Pengendalian Kompensatif"], answer: 1 },
+  { q: "Selera risiko (risk appetite) dalam konteks SPIP adalah...", options: ["Jumlah risiko yang sudah terjadi dalam suatu periode","Tingkat risiko yang bersedia diterima organisasi dalam mengejar tujuan, ditetapkan oleh pimpinan","Nilai kerugian maksimum yang dapat ditanggung instansi","Target pengurangan risiko yang ingin dicapai"], answer: 1 },
+  { q: "Residual risk dalam konteks penilaian risiko adalah...", options: ["Total risiko yang dihadapi instansi sebelum pengendalian","Level risiko yang tersisa setelah pengendalian yang ada diperhitungkan","Risiko yang sudah dihapus dari register risiko","Risiko yang berasal dari faktor eksternal yang tidak dapat dikendalikan"], answer: 1 },
+  { q: "Pemantauan SPIP yang dilakukan oleh APIP secara periodik disebut...", options: ["Pemantauan Berkelanjutan (Ongoing Monitoring)","Evaluasi Terpisah (Separate Evaluation)","Self-Assessment Pengendalian","Tinjauan Manajemen Rutin"], answer: 1 },
+  { q: "Komponen yang wajib ada dalam Rencana Tindak Pengendalian (RTP) yang baik meliputi...", options: ["Hanya deskripsi risiko dan pengendalian yang dipilih","Deskripsi risiko, strategi respons, kegiatan pengendalian, PIC, target waktu, anggaran, dan indikator keberhasilan","Nama pejabat yang bertanggung jawab dan anggaran saja","Daftar pengendalian yang sudah ada tanpa rencana perbaikan"], answer: 1 },
+  { q: "Laporan Pelaksanaan Pengelolaan Risiko instansi pemerintah didasarkan pada amanat...", options: ["UU No. 17/2003 tentang Keuangan Negara","PP No. 60/2008 tentang SPIP Pasal 13-17","Perka BPKP No. 5/2021 tentang Penilaian Maturitas","Peraturan Mendagri No. 77/2020"], answer: 1 },
+  { q: "Frekuensi pelaporan yang tepat untuk risiko dengan level sangat tinggi adalah...", options: ["Sekali setahun","Setiap semester","Setiap triwulan","Setiap bulan atau lebih sering sesuai kebutuhan"], answer: 3 }
 ];
 
 // =============================================
@@ -1344,11 +1262,11 @@ async function drawCertificate(canvasId, nama, unit, score, certNum, tanggal) {
   ctx.fillStyle = '#555';
   ctx.fillText('telah berhasil menyelesaikan dan LULUS dalam', W/2, 305);
 
-  // ── Nama pelatihan ────────────────────── y=346
-  ctx.font = 'bold 22px Georgia, serif';
+  // ── Nama pelatihan – 2 baris tetap ────── y=340 & 368
+  ctx.font = 'bold 24px Georgia, serif';
   ctx.fillStyle = navy;
-  ctx.fillText('Pelatihan Penguatan Implementasi SPIP', W/2, 340);
-  ctx.fillText('dan Manajemen Risiko Terintegrasi', W/2, 368);
+  ctx.fillText('Pelatihan Penguatan Implementasi SPIP', W/2, 342);
+  ctx.fillText('dan Manajemen Risiko Terintegrasi', W/2, 370);
 
   // ── Penyelenggara ─────────────────────── y=388 & 410
   // Baris 1: "Yang diselenggarakan melalui e-leaning oleh Badan Pengembangan"
@@ -1469,12 +1387,16 @@ async function drawCertificatePage2(canvasId, nama, unit, tanggal) {
   ctx.textAlign = 'left';
   materis.forEach((m, i) => {
     const y = listStartY + i * lineH;
+    // Number
     ctx.font = '18px Georgia, serif';
     ctx.fillStyle = '#555';
     ctx.fillText((i + 1) + '.', listX, y);
-    ctx.font = '18px Georgia, serif';
-    ctx.fillStyle = '#333';
-    ctx.fillText(m, listX + 36, y);
+    // Text - handle italic for certain parts
+    {
+      ctx.font = '18px Georgia, serif';
+      ctx.fillStyle = '#333';
+      ctx.fillText(m, listX + 36, y);
+    }
   });
 }
 
@@ -1483,6 +1405,7 @@ async function downloadCert() {
   const lastRec = state.certRecords[state.certRecords.length-1];
   const certNum = lastRec?.certNum || '';
   const certDateStr = lastRec?.dateStr || lastRec?.date || new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+  // Re-draw to make sure canvas is fresh before export
   await drawCertificate('cert-canvas', state.nama, state.unit, state.quizScore, certNum, certDateStr);
   const canvas1 = document.getElementById('cert-canvas');
   const link1 = document.createElement('a');
