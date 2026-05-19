@@ -1142,6 +1142,7 @@ function showResult(score) {
   document.getElementById('result-retry-section').style.display = pass ? 'none' : 'block';
 
   if (pass) {
+    const certDateStr = new Date().toLocaleDateString('id-ID', {day:'numeric',month:'long',year:'numeric'});
     const certNum = state.certConfig.prefix + String(Math.floor(Math.random()*9000)+1000);
     const record = {
       nama: state.nama, unit: state.unit, email: state.email,
@@ -1150,7 +1151,6 @@ function showResult(score) {
     };
     state.certRecords.push(record);
     saveToStorage();
-    const certDateStr = new Date().toLocaleDateString('id-ID', {day:'numeric',month:'long',year:'numeric'});
     setTimeout(async () => {
       await document.fonts.ready;
       await drawCertificate('cert-canvas', state.nama, state.unit, score, certNum, certDateStr);
